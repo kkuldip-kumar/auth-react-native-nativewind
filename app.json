@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "LoginDemo",
-    "slug": "LoginDemo",
-    "scheme": "logindemo",
+    "name": "e-com",
+    "slug": "e-com",
+    "scheme": "e-com",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
